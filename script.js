@@ -1,6 +1,5 @@
 const menu = document.querySelector('.menu');
 const nav = document.querySelector('.top nav');
-const header = document.querySelector('.top');
 const progress = document.querySelector('.scroll-progress');
 const backTop = document.querySelector('.back-top');
 
@@ -25,13 +24,12 @@ document.querySelectorAll('.faq details').forEach(detail => {
   });
 });
 
-// Scroll-linked polish: progress line, compact header and back-to-top control.
+// Scroll-linked polish: progress line and back-to-top control.
 let ticking = false;
 function updateScrollUI() {
   const max = document.documentElement.scrollHeight - window.innerHeight;
   const percent = max > 0 ? (window.scrollY / max) * 100 : 0;
   if (progress) progress.style.width = `${percent}%`;
-  header?.classList.toggle('scrolled', window.scrollY > 24);
   backTop?.classList.toggle('visible', window.scrollY > 520);
   ticking = false;
 }

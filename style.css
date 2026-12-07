@@ -10,8 +10,8 @@ body:before{content:"";position:fixed;inset:-30%;z-index:-1;pointer-events:none;
 @keyframes ambient{to{transform:rotate(360deg)}}
 html{scroll-behavior:smooth}
 .scroll-progress{position:fixed;z-index:1000;left:0;top:0;height:2px;width:0;background:linear-gradient(90deg,#1686ff,#7c72ff,#69d5ff);box-shadow:0 0 14px #299bff;pointer-events:none}
-.top{position:sticky;top:0;z-index:50;background:#080b12c9;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:height .3s,border-color .3s}
-.top.scrolled{height:68px;border-color:#69bfff35}
+.top{position:sticky;top:0;z-index:50;background:rgba(8,11,18,.38);backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);border-bottom:1px solid rgba(255,255,255,.10);transition:height .3s,background .3s,border-color .3s}
+.top.scrolled{height:68px;background:rgba(8,11,18,.52);border-color:#69bfff35}
 .brand img{filter:drop-shadow(0 0 10px #3d9eff45);transition:transform .45s var(--ease),filter .45s}
 .brand:hover img{transform:rotate(-9deg) scale(1.1);filter:drop-shadow(0 0 16px #3d9effa0)}
 .top nav a{position:relative;transition:color .25s}
@@ -63,3 +63,79 @@ html{scroll-behavior:smooth}
 .card.reveal:nth-child(2){transition-delay:.08s}.card.reveal:nth-child(3){transition-delay:.16s}.card.reveal:nth-child(4){transition-delay:.24s}
 @media(max-width:600px){.top{position:sticky}.top nav{z-index:60}.back-top{right:15px;bottom:15px;width:38px;height:38px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+
+/* Restore the original ADX navigation layout */
+.top {
+    position: relative;
+    top: auto;
+    height: 82px;
+    width: min(1240px, calc(100% - 48px));
+    margin: 0 auto;
+    background: transparent;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border-bottom: 1px solid #ffffff15;
+    transition: border-color .3s;
+}
+
+.top.scrolled {
+    height: 82px;
+    background: transparent;
+    border-color: #ffffff15;
+}
+
+.top nav {
+    display: flex;
+    gap: 32px;
+    color: #9aa8bc;
+    font-size: 13px;
+}
+
+.top nav a:hover,
+.foot a:hover {
+    color: #fff;
+}
+
+.github {
+    font-size: 12px;
+    border: 1px solid #ffffff28;
+    padding: 11px 15px;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    .top {
+        position: relative;
+        top: auto;
+        height: 70px;
+        width: calc(100% - 34px);
+        background: transparent;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+    }
+
+    .top.scrolled {
+        height: 70px;
+        background: transparent;
+    }
+
+    .top nav {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        z-index: 60;
+        background: #121c2a;
+        padding: 20px;
+        border: 1px solid #ffffff20;
+        border-radius: 10px;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .top nav.open {
+        display: flex;
+    }
+}
