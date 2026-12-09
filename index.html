@@ -9,8 +9,14 @@
   <link rel="shortcut icon" href="favicon.ico">
   <link rel="apple-touch-icon" href="assets/adx-crest-logo.webp">
   <link rel="manifest" href="site.webmanifest">
-  <meta name="description" content="ADX Browser by AnonDevX — browse without the noise.">
-  <title>ADX Browser — Browse without the noise</title>
+  <meta name="description" content="Meet ADX Browser by AnonDevX — a focused Windows browser with quick launch, tab controls, privacy tools and customizable new-tab wallpapers.">
+  <meta name="author" content="AnonDevX">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ADX Browser — A quieter way to browse">
+  <meta property="og:description" content="A focused Windows browser with thoughtful tab controls, privacy tools and a customizable new-tab experience.">
+  <meta property="og:image" content="assets/preview-anime-blue.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>ADX Browser — A quieter way to browse</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -23,13 +29,11 @@
   <header class="top"><a class="brand" href="#home"><img src="assets/adx-crest-logo.webp" alt="ADX crest logo"><span
         class="brand-name"><b>ADX</b><small>BROWSER</small></span></a><button class="menu"
       aria-label="Toggle menu">☰</button>
-    <nav><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="#shortcuts">Shortcuts</a><a
-        href="#faq">FAQ</a></nav><a class="github" href="https://github.com/AchinthaBhagya/ADX-Browser">View on GitHub
-      ↗</a>
+    <nav><a href="#features">Features</a><a href="#preview">Preview</a><a href="#workspace">Workspace</a><a href="#privacy">Privacy</a><a href="#shortcuts">Shortcuts</a><a href="#install">Install</a><a href="#faq">FAQ</a></nav><a class="github" href="https://github.com/AchinthaBhagya/ADX-Browser">View on GitHub ↗</a>
   </header>
   <main>
     <section class="hero wrap" id="home">
-      <div class="copy"><label>● BUILT FOR WINDOWS · BY ANONDEVX</label>
+      <div class="copy"><label>● ADX BROWSER 0.2.0 · BUILT FOR WINDOWS</label>
         <h1>Browse without<br>the <em>noise.</em></h1>
         <p>A lighter, calmer way to explore the web. ADX keeps your browser simple, your tabs under control, and your
           privacy in your hands.</p>
@@ -41,14 +45,76 @@
       <div class="stage">
         <div class="orbit"></div>
         <div class="real-shot">
-          <img src="https://anondevx.online/adxbrowser.png"
-            alt="ADX Browser new tab screen showing its dark interface and quick launch shortcuts">
+          <img src="assets/preview-anime-blue.webp"
+            alt="ADX Browser new tab page with custom anime wallpaper and quick-launch shortcuts">
           <span class="shot-caption">THE ADX BROWSER · WINDOWS</span>
         </div>
         <div class="chip c1">◈　<b>Privacy Shield</b><small>　Lite protection enabled</small></div>
         <div class="chip c2">⌁　<b>Smart tab sleeping</b><small>　Keep resources in check</small></div>
       </div>
     </section>
+
+
+    <section class="wrap preview-section" id="preview">
+      <div class="preview-heading">
+        <div><label>TAKE A CLOSER LOOK</label>
+          <h2>Your browser.<br><i>Your atmosphere.</i></h2>
+          <p class="intro">Explore the ADX new-tab experience with different wallpaper styles. Select any preview to view it in full size.</p>
+        </div>
+        <span class="preview-version">INTERFACE PREVIEW · 0.2.0</span>
+      </div>
+      <div class="preview-gallery">
+        <button class="preview-shot preview-shot-large" type="button" data-full="assets/preview-anime-blue.webp" aria-label="View blue anime wallpaper preview">
+          <img src="assets/preview-anime-blue.webp" alt="ADX Browser with blue and red anime wallpaper">
+          <span><b>01</b> Blue / Neon</span>
+        </button>
+        <button class="preview-shot" type="button" data-full="assets/preview-anime-monochrome.webp" aria-label="View monochrome anime wallpaper preview">
+          <img src="assets/preview-anime-monochrome.webp" alt="ADX Browser with monochrome anime wallpaper and red accents">
+          <span><b>02</b> Monochrome</span>
+        </button>
+        <button class="preview-shot" type="button" data-full="assets/preview-gta-theme.webp" aria-label="View city wallpaper preview">
+          <img src="assets/preview-gta-theme.webp" alt="ADX Browser with a purple city wallpaper">
+          <span><b>03</b> City / Sunset</span>
+        </button>
+      </div>
+      <p class="preview-note">Preview images show the browser interface with different new-tab backgrounds.</p>
+    </section>
+
+    <section class="wrap workspace-tour" id="workspace">
+      <div class="tour-heading">
+        <div><label>MADE FOR YOUR FLOW</label><h2>A workspace that<br><i>adapts to you.</i></h2></div>
+        <p>Move between the pages, tools and sessions you use every day. ADX brings the essentials into one focused browser window.</p>
+      </div>
+      <div class="tour-shell">
+        <div class="tour-tabs" role="tablist" aria-label="ADX Browser experiences">
+          <button class="tour-tab active" type="button" role="tab" aria-selected="true" data-tour="launch"><span>01</span><b>Quick launch</b><small>Start with your essentials</small></button>
+          <button class="tour-tab" type="button" role="tab" aria-selected="false" data-tour="tabs"><span>02</span><b>Tab control</b><small>Keep pages organized</small></button>
+          <button class="tour-tab" type="button" role="tab" aria-selected="false" data-tour="wallpaper"><span>03</span><b>Your atmosphere</b><small>Make the new tab yours</small></button>
+        </div>
+        <div class="tour-display">
+          <div class="tour-copy" aria-live="polite">
+            <label id="tour-kicker">A FOCUSED START</label>
+            <h3 id="tour-title">Your daily web, one click away.</h3>
+            <p id="tour-description">Keep frequently used destinations close with the ADX quick-launch layout. Start a search or jump straight into the sites you use most.</p>
+            <div class="tour-points" id="tour-points"><span>Brave Search</span><span>Quick links</span><span>Keyboard shortcuts</span></div>
+          </div>
+          <button class="tour-image" type="button" data-tour-image aria-label="Open selected ADX browser screenshot">
+            <img id="tour-screenshot" src="assets/preview-anime-blue.webp" alt="ADX Browser new tab quick launch screen">
+            <span>EXPLORE PREVIEW <b>↗</b></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap principles">
+      <div class="principle-intro"><label>THE THINKING BEHIND ADX</label><h2>Less clutter.<br><i>More control.</i></h2><p>ADX is built around a simple idea: the browser should help you move through the web, not compete for your attention.</p></div>
+      <div class="principle-list">
+        <article><span>01</span><div><h3>Useful by default</h3><p>Quick access, familiar keyboard controls and a clean browsing surface keep everyday actions close.</p></div><b>↗</b></article>
+        <article><span>02</span><div><h3>Privacy you can inspect</h3><p>Explore the project source and review how its privacy controls and update checks are described.</p></div><b>↗</b></article>
+        <article><span>03</span><div><h3>Your browser, your look</h3><p>Choose a new-tab wallpaper and shape the visual atmosphere of your browsing space.</p></div><b>↗</b></article>
+      </div>
+    </section>
+
     <section class="stats wrap">
       <div><b>01</b><span>Focused browser<br>experience</span></div>
       <div><b>0</b><span>ADX telemetry<br>and tracking</span></div>
@@ -96,6 +162,18 @@
           <h3>A session that stays separate.</h3>
           <p>Private tabs use their own cookie jar, which is cleared when the last private tab closes.</p>
         </article>
+        <article class="card">
+          <div class="art wallpaper-art"><div class="wallpaper-frame"><span>ADX</span><small>YOUR WALLPAPER</small></div></div>
+          <label>05 / MAKE IT YOURS</label>
+          <h3>Your own new-tab wallpaper.</h3>
+          <p>Give the new-tab page your own look with a personal background image and a focused shortcut layout.</p>
+        </article>
+        <article class="card">
+          <div class="art glass-art"><div class="glass-window"><i></i><i></i><i></i><b>ADX</b><small>GLASS-STYLE INTERFACE</small></div></div>
+          <label>06 / A CLEAN WORKSPACE</label>
+          <h3>Designed to stay out of the way.</h3>
+          <p>A compact browser frame, clear controls and a dark visual system keep attention on the page you're visiting.</p>
+        </article>
       </div>
     </section>
     <section class="privacy" id="privacy">
@@ -139,6 +217,16 @@
           WebView2 runtime required</small>
       </div><strong class="logo3d">AD<span>X</span></strong>
     </section>
+    <section class="wrap install-guide" id="install">
+      <div class="install-head"><label>GET STARTED IN MINUTES</label><h2>Your next browser<br><i>is a few clicks away.</i></h2><p>Download the latest Windows release from GitHub and follow the installer prompts.</p></div>
+      <div class="install-steps">
+        <article><span>01</span><div class="step-icon">↓</div><h3>Download</h3><p>Get the latest ADX Setup installer from the GitHub release.</p></article>
+        <article><span>02</span><div class="step-icon">▣</div><h3>Install</h3><p>Run the installer on a supported 64-bit Windows system.</p></article>
+        <article><span>03</span><div class="step-icon">↗</div><h3>Explore</h3><p>Open ADX, set up your workspace and make the new tab yours.</p></article>
+      </div>
+      <p class="install-note">Windows 10 / 11 · 64-bit · Microsoft Edge WebView2 Runtime required</p>
+    </section>
+
     <section class="wrap faq" id="faq"><label>GOOD QUESTIONS</label>
       <h2>Before you <i>open a new tab.</i></h2>
       <details>
@@ -176,6 +264,11 @@
   </footer>
   <div class="scroll-progress" aria-hidden="true"></div>
   <a class="back-top" href="#home" aria-label="Back to top">↑</a>
+  <dialog class="image-viewer" aria-label="Browser screenshot preview">
+    <button class="viewer-close" type="button" aria-label="Close preview">×</button>
+    <img src="" alt="Expanded ADX Browser screenshot">
+    <p>ADX BROWSER · INTERFACE PREVIEW</p>
+  </dialog>
   <script src="script.js"></script>
 </body>
 

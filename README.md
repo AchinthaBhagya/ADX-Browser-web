@@ -5,7 +5,13 @@ Animated, responsive landing page for ADX Browser by AnonDevX.
 ## Included
 - Responsive dark blue ADX landing page
 - Scroll-triggered reveal animations and ambient background motion
-- Animated feature cards, hero screenshot and floating status chips
+- Animated feature cards, local hero screenshot and floating status chips
+- Dedicated browser screenshot gallery with three supplied interface previews
+- Interactive product tour with quick-launch, tab-control and wallpaper views
+- Product principles section and three-step Windows installation guide
+- Open Graph and social sharing metadata
+- Click-to-expand screenshot lightbox
+- New-tab wallpaper and glass-style interface feature highlights
 - Scroll progress indicator and back-to-top control
 - Mobile navigation and FAQ accordion
 - Supplied `favicon.ico` wired into the page
@@ -19,7 +25,7 @@ Animated, responsive landing page for ADX Browser by AnonDevX.
 5. Set the output directory to `/` (or `.` if required).
 6. Deploy.
 
-Keep `assets/`, `favicon.ico`, and `site.webmanifest` alongside `index.html`.
+Keep `assets/`, `favicon.ico`, and `site.webmanifest` alongside `index.html`. The `assets/` folder includes the three ADX Browser preview screenshots.
 
 ## Download link
 The download buttons point to the latest GitHub release asset:
